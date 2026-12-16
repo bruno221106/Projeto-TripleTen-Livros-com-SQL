@@ -1,48 +1,50 @@
 # Projeto-TripleTen-Livros-com-Sql
-Análise de dados de marketing para avaliar aquisição de clientes, comportamento dos usuários e retorno sobre investimento.
-# Análise de Dados de Livros com SQL
+ # 📚 Análise de Dados de Livros com SQL
 
-## Sobre o projeto
+Projeto desenvolvido durante minha formação em Análise de Dados pela **TripleTen Brasil**, com o objetivo de analisar dados de uma startup do mercado literário e gerar informações que possam apoiar decisões para o desenvolvimento de um aplicativo voltado a leitores.
 
-Este projeto foi desenvolvido durante minha formação em Análise de Dados na TripleTen Brasil.
+## 🎯 Objetivo do projeto
 
-O objetivo foi analisar o banco de dados de uma startup do mercado literário que pretende desenvolver um aplicativo para leitores. A análise buscou entender melhor o catálogo de livros, as avaliações dos usuários, as editoras, os autores e o comportamento dos leitores.
+Investigar informações sobre livros, editoras, autores, avaliações e comportamento dos leitores, respondendo a perguntas de negócio por meio de consultas SQL.
 
-## Ferramentas utilizadas
+## 🛠️ Ferramentas utilizadas
 
-- SQL (PostgreSQL)
-- Python
-- Pandas
-- SQLAlchemy
-- Jupyter Notebook
+- **SQL (PostgreSQL):** consultas e análise do banco de dados.
+- **Python:** conexão e manipulação dos dados.
+- **Pandas:** organização e análise das informações.
+- **SQLAlchemy:** conexão com o banco de dados.
+- **Jupyter Notebook:** desenvolvimento e documentação das análises.
 
-## Análises realizadas
+## 🔎 Análises realizadas
 
-Foram desenvolvidas consultas SQL para responder a cinco perguntas de negócio:
+Foram elaboradas consultas SQL para responder às seguintes perguntas:
 
-1. Quantidade de livros publicados após 1º de janeiro de 2000.
-2. Número de avaliações e nota média de cada livro.
-3. Editora com maior quantidade de livros com mais de 50 páginas.
-4. Autor com maior média de avaliação entre livros com pelo menos 50 classificações.
-5. Média de resenhas escritas por usuários que avaliaram mais de 50 livros.
+1. Quantos livros foram publicados após 1º de janeiro de 2000?
+2. Quantas avaliações cada livro recebeu e qual foi sua nota média?
+3. Qual editora publicou a maior quantidade de livros com mais de 50 páginas?
+4. Qual autor apresentou a maior média de avaliação considerando livros com pelo menos 50 classificações?
+5. Quantas resenhas, em média, foram escritas por usuários que avaliaram mais de 50 livros?
 
-## Principais resultados
+## 📊 Principais resultados
 
-- 819 dos 1.000 livros analisados (81,9%) foram publicados após 1º de janeiro de 2000.
-- A Penguin Books apresentou a maior quantidade de livros com mais de 50 páginas, totalizando 42 títulos.
-- J.K. Rowling/Mary GrandPré apresentou média de avaliação de aproximadamente 4,29, considerando livros com pelo menos 50 classificações.
-- Usuários que avaliaram mais de 50 livros e escreveram ao menos uma resenha produziram, em média, 24,33 resenhas.
+- **Publicações:** 819 dos 1.000 livros analisados (81,9%) foram publicados após 1º de janeiro de 2000.
+- **Editoras:** a Penguin Books apresentou a maior quantidade de livros com mais de 50 páginas, totalizando 42 títulos.
+- **Autores:** J.K. Rowling/Mary GrandPré apresentou média de avaliação de aproximadamente 4,29 entre os livros com pelo menos 50 classificações.
+- **Engajamento:** usuários que avaliaram mais de 50 livros e escreveram ao menos uma resenha produziram, em média, 24,33 resenhas.
 
-## Conclusão
+## 💡 Conclusão
 
-A análise permitiu conhecer melhor o catálogo de livros e o comportamento dos leitores, identificando informações relevantes sobre publicações, editoras, autores e engajamento dos usuários.
+A análise permitiu compreender melhor o catálogo de livros e o comportamento dos leitores, identificando informações relevantes sobre publicações, editoras, autores e avaliações.
 
-Os resultados podem apoiar decisões estratégicas da startup, como a seleção de livros para o aplicativo, possíveis parcerias com editoras e iniciativas para incentivar a participação dos leitores.
+Os resultados podem contribuir para decisões estratégicas da startup, como a seleção de livros para o aplicativo, o desenvolvimento de parcerias com editoras e a criação de iniciativas para incentivar o engajamento dos leitores.
 
-## Autor
+## 🎓 Formação
 
-Bruno Mussa
+Projeto desenvolvido durante a formação em **Análise de Dados — TripleTen Brasil**.
 
-Formação em Análise de Dados — TripleTen Brasil
+## 👨‍💻 Autor
 
-[GitHub](https://github.com/bruno221106)
+**Bruno Mussa Sala**
+
+[GitHub](https://github.com/bruno221106)  
+[LinkedIn](http://www.linkedin.com/in/bruno-mussa-sala)
